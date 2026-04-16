@@ -1,4 +1,4 @@
-package com.example.banco.cqrs_es;
+package com.example.banco;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
