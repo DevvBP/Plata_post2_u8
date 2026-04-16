@@ -17,14 +17,13 @@ public class CuentaCommandService {
 
     private final EventStoreRepository eventStoreRepository;
     private final ApplicationEventPublisher eventPublisher;
-    private final ObjectMapper objectMapper;
+    private final ObjectMapper objectMapper = new ObjectMapper()
+            .registerModule(new com.fasterxml.jackson.datatype.jsr310.JavaTimeModule());
 
     public CuentaCommandService(EventStoreRepository eventStoreRepository, 
-                                ApplicationEventPublisher eventPublisher,
-                                ObjectMapper objectMapper) {
+                                ApplicationEventPublisher eventPublisher) {
         this.eventStoreRepository = eventStoreRepository;
         this.eventPublisher = eventPublisher;
-        this.objectMapper = objectMapper;
     }
 
     @Transactional

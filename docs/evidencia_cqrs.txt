@@ -1,0 +1,19 @@
+﻿=== 1. Crear cuenta ===
+Respuesta (ID Cuenta): 2159bf74-7276-4dba-810c-4d61732d21ee
+
+=== 2. Depositar dinero ===
+Deposito 50 completado.
+
+=== 3. Retirar dinero ===
+Retiro 30 completado.
+
+=== 4. Intentar retirar mas dinero del disponible (espera 400) ===
+Status Code: 400
+Error Body: {"error":"Fondos insuficientes al retirar."}
+
+=== 5. Consultar el saldo actualizado ===
+Cuenta: {"id":"2159bf74-7276-4dba-810c-4d61732d21ee","titular":"Juan Perez","saldo":120.00}
+
+=== 6. Consultar el historial de movimientos ===
+Movimientos: [{"id":3,"cuentaId":"2159bf74-7276-4dba-810c-4d61732d21ee","tipoOperacion":"RETIRO","monto":30.00,"fecha":"2026-04-16T11:53:08.669398"},{"id":2,"cuentaId":"2159bf74-7276-4dba-810c-4d61732d21ee","tipoOperacion":"DEPOSITO","monto":50.00,"fecha":"2026-04-16T11:53:08.625288"},{"id":1,"cuentaId":"2159bf74-7276-4dba-810c-4d61732d21ee","tipoOperacion":"APERTURA","monto":100.00,"fecha":"2026-04-16T11:53:08.244383"}]
+
